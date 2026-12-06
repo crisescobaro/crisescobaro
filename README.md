@@ -1,91 +1,84 @@
-<h1 align="center">¡Hola!  Soy Cristian Escobar 👋</h1>
-<h3 align="center">Full Stack Web & Mobile Developer</h3>
+<h1 align="center">¡Hola! Soy Cristian Escobar 👋</h1>
+<h3 align="center">Full Stack & Mobile Software Engineer · Web · Mobile · Cloud · IA</h3>
 
 <p align="center">
-  Soy un desarrollador Full Stack especializado en la creación de aplicaciones multiplataforma, desde el diseño de interfaces (UI/UX) hasta la implementación de lógica en el servidor. Tengo experiencia en bases de datos, despliegue en la nube e Inteligencia Artificial, asegurando un rendimiento óptimo y una experiencia de usuario fluida.
+  Ingeniero de Software Full Stack & Mobile con <strong>más de 3 años de experiencia</strong> en arquitectura, desarrollo y despliegue en producción de plataformas SaaS web y aplicaciones móviles multiplataforma (iOS y Android). Enfocado en arquitectura limpia, escalabilidad, pruebas automatizadas, CI/CD en la nube e inteligencia artificial aplicada.
 </p>
-
-
-
-
-
-
----
-
----
-
-## Tecnologías y Herramientas 💻
 
 <p align="center">
-  <!-- Frontend -->
-  <img src="https://img.shields.io/badge/-ReactJS-%2361DAFB?style=for-the-badge&logo=react&logoColor=black" alt="ReactJS"/>
-  <img src="https://img.shields.io/badge/-Next.js-%23000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js"/>
-  <img src="https://img.shields.io/badge/-Astro-%23FF5D01?style=for-the-badge&logo=astro&logoColor=white" alt="Astro"/>
-  <img src="https://img.shields.io/badge/-Flutter-%2302569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
-  <img src="https://img.shields.io/badge/-TailwindCSS-%2338B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="TailwindCSS"/>
-  <img src="https://img.shields.io/badge/-Bootstrap-%23563D7C?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap"/>
-  <img src="https://img.shields.io/badge/-CSS3-%231572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-  <img src="https://img.shields.io/badge/-Sass-%23CC6699?style=for-the-badge&logo=sass&logoColor=white" alt="Sass"/>
-  <img src="https://img.shields.io/badge/-JavaScript-%23F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/-TypeScript-%233178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-
-  <!-- Backend -->
-  <img src="https://img.shields.io/badge/-NodeJS-%23339933?style=for-the-badge&logo=node.js&logoColor=white" alt="NodeJS"/>
-  <img src="https://img.shields.io/badge/-Express-%23000000?style=for-the-badge&logo=express&logoColor=white" alt="Express"/>
-  <img src="https://img.shields.io/badge/-NestJS-%23E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS"/>
-
-  <!-- IA & ML -->
-  <img src="https://img.shields.io/badge/-TensorFlow-%23FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
-
-  <!-- Bases de Datos -->
-  <img src="https://img.shields.io/badge/-MongoDB-%2347A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
-  <img src="https://img.shields.io/badge/-PostgreSQL-%23336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/-MySQL-%234479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/-Supabase-%233ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"/>
-
-  <!-- Testing -->
-  <img src="https://img.shields.io/badge/-Jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white" alt="Jest"/>
-  <img src="https://img.shields.io/badge/-TestingLibrary-%23E33332?style=for-the-badge&logo=testing-library&logoColor=white" alt="Testing Library"/>
-
-  <!-- State Management & Data -->
-  <img src="https://img.shields.io/badge/-Redux-%23764ABC?style=for-the-badge&logo=redux&logoColor=white" alt="Redux"/>
-  <img src="https://img.shields.io/badge/-ReactQuery-%23FF4154?style=for-the-badge&logo=react-query&logoColor=white" alt="React Query"/>
-
-  <!-- Dev Tools -->
-  <img src="https://img.shields.io/badge/-NPM-%23CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm"/>
-  <img src="https://img.shields.io/badge/-Git-%23F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/-GitHub-%23121011?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/-VS%20Code-%23007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code"/>
-  <img src="https://img.shields.io/badge/-Vite-%23646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/>
-  <img src="https://img.shields.io/badge/-Docker-%232496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/-Swagger-%2385EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger"/>
-  <img src="https://img.shields.io/badge/-Postman-%23FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
-
-  <!-- Cloud & Deploy -->
-  <img src="https://img.shields.io/badge/-AWS-%23232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS"/>
-  <img src="https://img.shields.io/badge/-GCP-%234285F4?style=for-the-badge&logo=google-cloud&logoColor=white" alt="GCP"/>
-  <img src="https://img.shields.io/badge/-Vercel-%23000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
-  <img src="https://img.shields.io/badge/-Netlify-%23000000?style=for-the-badge&logo=netlify&logoColor=white" alt="Netlify"/>
-  <img src="https://img.shields.io/badge/-Railway-%2300A86B?style=for-the-badge&logo=railway&logoColor=white" alt="Railway"/>
-
-  <!-- Diseño -->
-  <img src="https://img.shields.io/badge/-Figma-%23000000?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"/>
-  <img src="https://img.shields.io/badge/-Photoshop-%23007ACC?style=for-the-badge&logo=adobe-photoshop&logoColor=white" alt="Photoshop"/>
+  <a href="https://www.linkedin.com/in/crisescobaro/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:cristianfelipeescobar673@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://www.tiktok.com/@escobar___dev" target="_blank">
+    <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/>
+  </a>
 </p>
 
+---
+
+### 🚀 En qué me enfoco
+
+- **Arquitectura SaaS End-to-End:** Desarrollo de plataformas web multi-tenant con **Next.js (App Router), React, TypeScript** y backends modulares en **NestJS / Node.js**.
+- **Aplicaciones Móviles Multiplataforma:** Desarrollo de apps en **Flutter & Dart** para iOS y Android con almacenamiento seguro, streaming multimedia y notificaciones push con **Firebase (FCM)**.
+- **Cloud, Contenedores & CI/CD:** Automatización de despliegues en producción con **Docker (multi-stage builds)**, **Google Cloud Platform (Cloud Run, Cloud Build, Secret Manager)** y **AWS**.
+- **IA Aplicada e Integraciones Enterprise:** Integración con **Google Gemini AI**, **Google Workspace APIs (Drive, Sheets, SMTP)**, **Meta Marketing API** y **Google Ads API**.
+- **Calidad y Seguridad:** Control de acceso por roles (RBAC), autenticación segura (OAuth 2.0 / JWT) y pruebas unitarias automatizadas (**Jest** y **Node Test Runner**).
 
 ---
+
+### 🛠️ Stack Tecnológico
+
+#### Frontend Web
+<p>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
+  <img src="https://img.shields.io/badge/Astro-FF5D01?style=for-the-badge&logo=astro&logoColor=white" alt="Astro"/>
+  <img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white" alt="Redux"/>
+  <img src="https://img.shields.io/badge/Zustand-443E38?style=for-the-badge&logo=react&logoColor=white" alt="Zustand"/>
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/>
+</p>
+
+#### Desarrollo Mobile
+<p>
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase"/>
+</p>
+
+#### Backend y Bases de Datos
+<p>
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel"/>
+</p>
+
+#### Cloud, DevOps, Testing e IA
+<p>
+  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud Platform"/>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/NGINX-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="NGINX"/>
+  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini AI"/>
+  <img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white" alt="Jest"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
+</p>
+
+---
+
 <p align="center">
-<img src="https://media.giphy.com/media/iIqmM5tTjmpOB9mpbn/giphy.gif" width="300"/>
+  📍 Pereira, Colombia · Abierto a oportunidades remotas y colaboraciones de ingeniería
 </p>
-
-
----
-
----
-
-## Conéctate conmigo 🌍
-
-- [LinkedIn](https://www.linkedin.com/in/crisescobaro/)
-- [Tik Tok](https://www.tiktok.com/@escobar___dev?_t=ZS-8w90J3g7XFQ&_r=1)
-- [Gmail](mailto:cristianfelipeescobar673@gmail.com)
