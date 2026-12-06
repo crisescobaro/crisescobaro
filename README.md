@@ -12,7 +12,7 @@
   <a href="mailto:cristianfelipeescobar673@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <a href="https://www.tiktok.com/@escobar_develop" target="_blank">
+  <a href="https://www.tiktok.com/@escobar_dev" target="_blank">
     <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/>
   </a>
 </p>
